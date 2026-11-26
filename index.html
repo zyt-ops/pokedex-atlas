@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>全国图鉴 · 宝可梦百科</title>
+    <meta name="theme-color" content="#214a40" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <a class="brand" href="#dex"><i class="ball"></i>宝可梦百科</a>
+        <nav aria-label="主导航">
+          <a href="#dex">全国图鉴</a><a href="#calc">伤害计算器</a
+          ><a href="#library">资料检索</a><a href="#teams">双打队伍库</a>
+        </nav>
+      </div>
+    </header>
+    <main id="app" class="wrap"></main>
+    <footer class="wrap">
+      宝可梦百科 · 全国图鉴　/　数据来自 Pokémon Showdown、PokéAPI 和 Smogon
+    </footer>
+    <script src="dex.js"></script>
+    <script src="art.js"></script>
+    <script src="engine.js"></script>
+    <script src="app.js"></script>
+    <script src="calculator.js"></script>
+    <script src="teams-data.js"></script>
+    <script src="teams.js"></script>
+    <script>
+      route();
+    </script>
+  </body>
+</html>
